@@ -1,0 +1,12 @@
+{
+  "name": "Yomira",
+  "short_name": "Yomira",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#18181a",
+  "theme_color": "#18181a",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
